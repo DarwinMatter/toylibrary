@@ -1,0 +1,9 @@
+pyproject.toml
+src/toylibrary/__init__.py
+src/toylibrary/layers.py
+src/toylibrary/operations.py
+src/toylibrary.egg-info/PKG-INFO
+src/toylibrary.egg-info/SOURCES.txt
+src/toylibrary.egg-info/dependency_links.txt
+src/toylibrary.egg-info/requires.txt
+src/toylibrary.egg-info/top_level.txt
